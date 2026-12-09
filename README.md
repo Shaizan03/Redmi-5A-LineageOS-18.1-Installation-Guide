@@ -16,6 +16,19 @@ This project is based on my practical experience, including
 bootloader unlocking, custom recovery installation, system
 backup, ROM flashing and troubleshooting.
 
+
+## Project Documentation
+
+| Document | Description |
+|---|---|
+| [Bootloader](BOOTLOADER.md) | Bootloader unlocking |
+| [Recovery](RECOVERY.md) | OrangeFox recovery |
+| [Backup](BACKUP.md) | MIUI backup and SHA-256 verification |
+| [Installation](INSTALLATION.md) | Complete ROM flashing process |
+| [Troubleshooting](TROUBLESHOOTING.md) | Problems and solutions |
+| [Downloads](DOWNLOADS.md) | Software and download resources |
+
+
 ## Device Specifications
 
 | Specification | Details |
